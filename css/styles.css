@@ -768,6 +768,9 @@ h3 { font-size: 1.25rem; }
 .project-pair--feature img { aspect-ratio: 16 / 9; }
 .project-pair--feature img:first-child { grid-column: 1 / -1; }
 .project-pair--feature img:nth-child(2) { aspect-ratio: 9 / 16; }
+.project-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-2); }
+.project-gallery img { width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: var(--radius); display: block; background: var(--bg-alt); }
+.project-gallery img:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
 .project-subhead { font-size: 1.0625rem; margin: var(--space-3) 0 var(--space-1); }
 .project-subhead:first-of-type { margin-top: 0; }
 /* ===== Service pages ===== */
@@ -834,6 +837,8 @@ h3 { font-size: 1.25rem; }
   .cta-actions .btn { width: 100%; }
   .project-card--pair { padding: var(--space-3); }
   .project-pair, .project-pair--feature { grid-template-columns: 1fr; }
+  .project-gallery { grid-template-columns: 1fr; }
+  .project-gallery img:not(:first-child) { max-width: 70%; justify-self: center; }
   .project-pair--compact { gap: var(--space-2); }
   .project-detail { padding: var(--space-3); }
   .project-pair--feature img:nth-child(2) { max-width: 70%; justify-self: center; }
