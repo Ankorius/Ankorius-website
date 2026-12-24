@@ -837,6 +837,7 @@ h3 { font-size: 1.25rem; }
   .cta-actions .btn { width: 100%; }
   .project-card--pair { padding: var(--space-3); }
   .project-pair, .project-pair--feature { grid-template-columns: 1fr; }
+  .project-photo { aspect-ratio: 4 / 5; object-position: 47% 50%; }
   .project-gallery { grid-template-columns: 1fr; }
   .project-gallery img:not(:first-child) { max-width: 70%; justify-self: center; }
   .project-pair--compact { gap: var(--space-2); }
